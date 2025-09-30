@@ -1,5 +1,7 @@
 import os
 
+#Estudos em python - Sabor Express
+
 restaurantes = [{'nome':'Praça', 'categoria':'Japonesa', 'ativo':False},
                 {'nome':'Pizza Suprema', 'categoria':'Pizza', 'ativo':True},
                 {'nome':'Cantina', 'categoria':'Italiano', 'ativo':False}]
@@ -115,4 +117,4 @@ def main():
 
 if __name__ == '__main__':
     main()
-    
+
